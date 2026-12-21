@@ -4,8 +4,8 @@
 
 I design, build, and maintain reliable software systems, with a focus on backend engineering, automation, debugging, and pragmatic AI integration.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.yuvrajkurmi.com.np)
-[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@yuvrajkurmi.com.np)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.yubrajkurmi.com.np)
+[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@yubrajkurmi.com.np)
 
 ## What I build
 

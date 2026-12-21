@@ -1,50 +1,94 @@
+<div align="center">
+
 # Yuvraj Kurmi
 
-**Systems & AI Engineer** · Kathmandu, Nepal
+### Systems · AI · Security · Reliability
 
-I design, build, and maintain reliable software systems, with a focus on backend engineering, automation, debugging, and pragmatic AI integration.
+**I build useful software, break it with intention, then make it stronger.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.yubrajkurmi.com.np)
-[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@yubrajkurmi.com.np)
+_Kathmandu, Nepal_
 
-## What I build
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.yuvrajkurmi.com.np)
+[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@yuvrajkurmi.com.np)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BugBasherX)
 
-- **Resilient backend systems** — APIs, local-first applications, databases, authentication, and secure service boundaries
-- **Developer tooling** — application scaffolding, workflow automation, and reproducible development environments
-- **Testing & reliability** — root-cause investigation, regression coverage, CI/CD, and observability
-- **Full-stack products** — practical interfaces backed by production-minded infrastructure
+</div>
 
-## Selected projects
+## `$ whoami`
 
-| Project | Overview | Stack |
-|---|---|---|
-| [**AppGenix**](https://github.com/BugBasherX/AppGenix) | A Next.js application generator focused on fast, configurable project scaffolding. | Next.js, TypeScript |
-| [**Devfolio**](https://github.com/BugBasherX/devfolio) | An interactive, local-first portfolio with a dual-engine database and cryptographic security layer. | Node.js, PostgreSQL, SQLite, Docker |
+Independent engineer focused on turning complex requirements into dependable systems. My work spans full-stack development, backend architecture, automation, and security-conscious engineering.
 
-## Technical stack
+I am most effective at the point where software has to leave the demo: unclear failures, fragile integrations, production constraints, and the need for clear, repeatable solutions.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45BA4B?style=flat-square&logo=playwright&logoColor=white)
+## What I work on
 
-## Engineering approach
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Backend & Systems</strong>
+      <br><br>
+      APIs, databases, authentication, local-first applications, and infrastructure designed around clarity and reliability.
+    </td>
+    <td width="50%">
+      <strong>AI & Developer Tools</strong>
+      <br><br>
+      Practical AI workflows, application generation, and tooling that reduces repetitive engineering work.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Security & Hardening</strong>
+      <br><br>
+      Input validation, privacy-aware data handling, secure boundaries, threat-aware implementation, and defensive automation.
+    </td>
+    <td width="50%">
+      <strong>Debugging & Reliability</strong>
+      <br><br>
+      Root-cause investigation, regression coverage, CI/CD, observability, and reproducible fixes.
+    </td>
+  </tr>
+</table>
+
+## Featured public work
+
+| Project | Why it matters |
+|---|---|
+| [**AppGenix**](https://github.com/BugBasherX/AppGenix) | TypeScript and Next.js tooling for faster, consistent application creation. |
+| [**LastWave Native**](https://github.com/BugBasherX/LastWave-Native) | A Kotlin Android music client with smart playlists, synchronized lyrics, and Last.fm integration. |
+| [**Student Management System**](https://github.com/BugBasherX/student-management-system) | A C-based system exploring practical record management and core software fundamentals. |
+
+## Stack
+
+### Languages & Runtime
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Systems & Delivery
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+## Engineering process
 
 ```text
-observe  →  reproduce  →  isolate  →  fix  →  verify  →  document
+Understand  →  Reproduce  →  Trace  →  Implement  →  Test  →  Harden  →  Document
 ```
 
-I care about clear boundaries, measurable outcomes, and software that remains understandable after the initial implementation.
+> Good engineering is not only about making software work.<br>
+> It is about making the right behavior obvious, repeatable, and difficult to break.
 
-## Let's connect
+## Connect
 
-Open to thoughtful collaboration, engineering discussions, and well-defined technical opportunities.
+Open to technically interesting collaborations, rigorous engineering discussions, and opportunities where reliability is a requirement rather than an afterthought.
 
 - **Portfolio:** [yuvrajkurmi.com.np](https://www.yuvrajkurmi.com.np)
 - **Email:** [info@yuvrajkurmi.com.np](mailto:info@yuvrajkurmi.com.np)
-- **GitHub:** [@BugBasherX](https://github.com/BugBasherX)
+- **GitHub:** [github.com/BugBasherX](https://github.com/BugBasherX)

@@ -4,6 +4,6 @@
   <a href="https://github.com/BugBasherX/AppGenix">AppGenix</a> ·
   <a href="https://github.com/BugBasherX/LastWave-Native">LastWave Native</a> ·
   <a href="https://github.com/BugBasherX/student-management-system">Student Management System</a> ·
-  <a href="https://www.yuvrajkurmi.com.np">Portfolio</a> ·
-  <a href="mailto:info@yuvrajkurmi.com.np">Email</a>
+  <a href="https://www.yubrajkurmi.com.np">Portfolio</a> ·
+  <a href="mailto:info@yubrajkurmi.com.np">Email</a>
 </p>
